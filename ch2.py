@@ -1,0 +1,5 @@
+a = int(input("enter the number 1:"))
+b = int(input("enter the number 2:"))
+print("number is:,a")
+print("number is:,b")
+print(a+b)
